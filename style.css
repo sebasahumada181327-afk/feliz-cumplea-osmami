@@ -1,0 +1,259 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+    scroll-snap-type: y mandatory;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#fff5f8;
+
+}
+
+/* BIENVENIDA */
+
+.inicio{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#ffd6e7,#fff);
+
+}
+
+.inicio h1{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+    color:#d63384;
+
+}
+
+.inicio p{
+
+    font-size:25px;
+
+    margin-bottom:40px;
+
+}
+
+button{
+
+    padding:18px 45px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#ff4d88;
+
+    color:white;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.1);
+
+}
+
+.recuerdos{
+
+    display:none;
+
+    background:#fff5f8;
+
+}
+
+/* FOTOS */
+
+.foto{
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+    
+    scroll-snap-align: start;
+
+}
+
+.foto img{
+
+    width:90%;
+    max-width:900px;
+    max-height:70vh;
+
+    object-fit:contain;
+
+    background:white;
+
+    padding:18px;
+
+    border-radius:25px;
+
+    border:2px solid rgba(255,255,255,.8);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.18),
+        0 25px 60px rgba(0,0,0,.12);
+
+    transition:.5s;
+
+}
+
+.foto h2{
+
+    margin-top:35px;
+
+    font-size:38px;
+
+    color:#b03060;
+
+    text-align:center;
+
+    max-width:900px;
+
+    line-height:1.5;
+
+    font-weight:300;
+
+}
+
+.ocultar{
+
+    opacity:0;
+
+    transition:opacity 1s ease;
+
+}
+/* INTRO */
+
+#intro{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    background:black;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:1s;
+
+    z-index:999;
+
+}
+
+#textoIntro{
+
+    color:white;
+
+    font-size:55px;
+
+    text-align:center;
+
+    width:80%;
+
+    opacity:0;
+
+    transition:.8s;
+
+}
+/* PÉTALOS */
+
+#petalos{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    top:0;
+    left:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+
+    z-index:5;
+
+}
+
+.petalo{
+
+    position:absolute;
+
+    top:-50px;
+
+    width:20px;
+
+    height:20px;
+
+    background:#ffb6c1;
+
+    border-radius:70% 30% 70% 30%;
+
+    opacity:.8;
+
+    animation:caer linear infinite;
+
+}
+
+@keyframes caer{
+
+    0%{
+
+        transform:translateY(-50px) rotate(0deg);
+
+    }
+
+    100%{
+
+        transform:translateY(110vh) rotate(360deg);
+
+    }
+
+}
